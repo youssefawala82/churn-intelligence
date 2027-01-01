@@ -1,0 +1,10 @@
+-r requirements-api.txt
+
+# Notebooks
+matplotlib
+seaborn
+jupyter
+
+# Tests
+pytest
+httpx

@@ -1,0 +1,9 @@
+# What the running app needs. The Docker image installs only this file.
+fastapi>=0.115
+uvicorn>=0.30
+pandas>=2.2
+numpy>=2.0
+joblib>=1.4
+# Pinned: models/best_churn_model.joblib was saved with this version.
+# To upgrade, change the pin and re-run notebooks/finalize_churn_model.ipynb.
+scikit-learn==1.8.0

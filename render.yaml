@@ -1,0 +1,9 @@
+# Render reads this file when you choose New > Blueprint.
+services:
+  - type: web
+    name: churn-intelligence
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/
